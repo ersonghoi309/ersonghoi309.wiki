@@ -4,9 +4,11 @@ We pride ourselves on our ability to supply our customers with the most unique d
 
 Our extensive list of furnishings and home décor will cater to any interior decoration or design project. We provide the finest home décor to complement and enhance existing interior architecture. 
 
+
 •	<a href="http://www.philbee.com.au">Gas Lift Bar Stools wholesale</a>
 
 •	<a href="http://www.philbee.com.au">Vintage Furniture wholesale</a>
+
 
 We also understand the importance of our business on a global and social scale. This is why we are going green at every opportunity. We will provide you with most innovate and ecofriendly furniture. Here at Phil Bee we understand the importance of community, that’s why we support small businesses from all across the globe. 
 
@@ -17,6 +19,7 @@ We offer Big Impact and Big Profit for your business. Ranges include Industrial,
 
 HOME DECOR FOR EVERY SPACE
 Here at Phil Bee Interiors we strive to bring our customers the latest designs and most sought after unique designer furniture and gifts. We cater to a huge range of styles and spaces with furnishings ranging from hand painted wall art to ceramic vases, to thoughtful gift ideas including jewellery boxes and candle holders. Whether your space is big or small, furnish your home with confidence at Phil Bee Interiors.
+
 •	<a href="http://www.philbee.com.au">Cowhide Bags Wholesale</a>
 
 •	<a href="http://www.philbee.com.au">Leather Ottomans</a>
